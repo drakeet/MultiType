@@ -144,7 +144,7 @@ adapter.register(Data::class).to(
 
 See `OneDataToManyActivity`, `OneToManyFlow` and `OneToManyEndpoint` for more details.
 
-**More methods that you can override from [ItemViewDelegate](library/src/main/kotlin/me/drakeet/multitype/ItemViewDelegate.kt)**:
+**More methods that you can override from [ItemViewDelegate](library/src/main/kotlin/com/drakeet/multitype/ItemViewDelegate.kt)**:
 
 ```kotlin
 open fun onBindViewHolder(holder: VH, item: T, payloads: List<Any>)
